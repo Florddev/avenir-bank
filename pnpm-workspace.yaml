@@ -1,0 +1,7 @@
+packages:
+  - 'apps/*'
+  - 'apps/api/*'
+  - 'packages/*'
+  - 'packages/infrastructure/*'
+  - 'packages/presentation/*'
+  - 'tooling/*'

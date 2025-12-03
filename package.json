@@ -1,0 +1,35 @@
+{
+  "name": "@avenir-bank/root",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "apps/api/*",
+    "packages/*",
+    "packages/infrastructure/*",
+    "packages/presentation/*",
+    "tooling/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web-react": "turbo run dev --filter=@avenir-bank/web-react",
+    "dev:web-vue": "turbo run dev --filter=@avenir-bank/web-vue",
+    "dev:api:fastify": "turbo run dev --filter=@avenir-bank/infrastructure-fastify",
+    "dev:api:nest": "turbo run dev --filter=@avenir-bank/infrastructure-nest",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean && rm -rf node_modules .turbo"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.0",
+    "typescript": "^5.3.0",
+    "prettier": "^3.2.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

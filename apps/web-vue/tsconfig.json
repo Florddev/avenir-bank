@@ -1,0 +1,12 @@
+{
+  "extends": "@avenir-bank/typescript-config/vue.json",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/domain" },
+    { "path": "../../packages/presentation/vue" },
+    { "path": "../../packages/shared" }
+  ]
+}

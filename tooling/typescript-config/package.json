@@ -1,0 +1,5 @@
+{
+  "name": "@avenir-bank/typescript-config",
+  "version": "1.0.0",
+  "files": ["*.json"]
+}

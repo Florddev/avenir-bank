@@ -1,0 +1,11 @@
+{
+  "name": "@avenir-bank/api-fastify",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "@avenir-bank/infrastructure-fastify": "workspace:*",
+    "@avenir-bank/infrastructure-adapters": "workspace:*"
+  }
+}

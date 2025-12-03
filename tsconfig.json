@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/domain" },
+    { "path": "./packages/application" },
+    { "path": "./packages/shared" },
+    { "path": "./packages/infrastructure/adapters" },
+    { "path": "./packages/infrastructure/fastify" },
+    { "path": "./packages/infrastructure/nest" },
+    { "path": "./packages/presentation/react" },
+    { "path": "./packages/presentation/vue" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "@avenir-bank/typescript-config/react.json",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/domain" },
+    { "path": "../../packages/presentation/react" },
+    { "path": "../../packages/shared" }
+  ]
+}

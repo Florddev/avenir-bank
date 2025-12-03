@@ -1,0 +1,5 @@
+{
+  "name": "@avenir-bank/eslint-config",
+  "version": "1.0.0",
+  "files": ["*.js"]
+}
